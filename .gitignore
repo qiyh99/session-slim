@@ -1,0 +1,13 @@
+/target/
+*.bak
+*.bak.*
+*.db
+*.db-wal
+*.db-shm
+*.jsonl
+*.tmp
+*.app/
+*.icns
+*.zip
+.DS_Store
+Thumbs.db
