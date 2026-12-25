@@ -404,7 +404,21 @@ fn encode_assistant_payload(meta: &[u8], text: &str, req_id: &str) -> Vec<u8> {
 }
 
 fn encode_gen_metadata(exec_id: &str) -> Vec<u8> {
+    let f1_chat_model = pb::encode_message(&[
+        PbField { field_num: 3, wire_type: 0, value: PbValue::Varint(1557) },
+        PbField {
+            field_num: 19,
+            wire_type: 2,
+            value: PbValue::Bytes(b"gemini-4-helium".to_vec()),
+        },
+        PbField {
+            field_num: 21,
+            wire_type: 2,
+            value: PbValue::Bytes(b"Gemini Helium (Medium)".to_vec()),
+        },
+    ]);
     pb::encode_message(&[
+        PbField { field_num: 1, wire_type: 2, value: PbValue::Bytes(f1_chat_model) },
         PbField { field_num: 4, wire_type: 2, value: PbValue::Bytes(exec_id.as_bytes().to_vec()) },
     ])
 }
