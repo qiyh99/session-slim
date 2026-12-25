@@ -28,7 +28,7 @@ jobs:
       - name: Package macOS SwiftUI App
         run: |
           mkdir -p SessionSlim.app/Contents/MacOS SessionSlim.app/Contents/Resources
-          swiftc -O macos/SessionSlimApp.swift \
+          swiftc -O -parse-as-library macos/SessionSlimApp.swift \
             -o SessionSlim.app/Contents/MacOS/SessionSlim \
             -framework AppKit -framework SwiftUI -framework UniformTypeIdentifiers
 

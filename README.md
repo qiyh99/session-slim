@@ -120,7 +120,7 @@ cargo test
 ### Build the Native macOS SwiftUI App
 
 ```bash
-swiftc -O macos/SessionSlimApp.swift -o SessionSlim \
+swiftc -O -parse-as-library macos/SessionSlimApp.swift -o SessionSlim \
   -framework AppKit -framework SwiftUI -framework UniformTypeIdentifiers
 ```
 
