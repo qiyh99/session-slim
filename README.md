@@ -4,7 +4,9 @@
 
 # SessionSlim
 
-**AI Session Slimming · Inspection · Cross-Agent Live Sync**
+**Rescue "Poisoned" AI Sessions — Remove Refusals, Errors & Bloat to Restore Normal Replies**
+
+> **Why SessionSlim?** Once an AI agent refuses a request, the refusal stays in context and makes future replies degrade rapidly — after repeated refusals, the session becomes nearly unusable. The same happens when Claude Code silently falls back to a degraded model. **Delete the refusals, errors, and bad turns, and the conversation works normally again.**
 
 Clean, prune, reorganize, and sync **Claude Code** (`.jsonl`) and **Antigravity** (`.db`) conversation sessions with a lightweight Rust core and native desktop UIs — no WebView required.
 
